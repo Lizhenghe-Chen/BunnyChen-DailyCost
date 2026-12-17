@@ -84,8 +84,6 @@
       return new Promise(r => setTimeout(r, Math.max(0, Number(ms) || 0)));
     },
 
-    sleep: ms => new Promise(r => setTimeout(r, Math.max(0, ms || 0))),
-
     // ========== 文本处理 ==========
 
     clean(v) {

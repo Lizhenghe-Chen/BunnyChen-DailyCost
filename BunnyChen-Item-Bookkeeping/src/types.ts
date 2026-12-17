@@ -322,16 +322,6 @@ export interface PlatformSummary {
   count: number;
 }
 
-/** 资产总览 */
-export interface AssetOverview {
-  total_value: number;
-  total_recovered: number;
-  net_asset: number;
-  daily_burn_rate: number;
-  active_count: number;
-  archived_count: number;
-}
-
 /** 分类消费汇总 */
 export interface CategorySummary {
   category: string;

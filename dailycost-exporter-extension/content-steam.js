@@ -57,7 +57,7 @@
       addAll(map, parseRows(D.parseHtml("<table>" + data.html + "</table>"), batch));
       if (!data.cursor) break;
       cursor = data.cursor;
-      await D.sleep(options.delayMs || 500);
+      await D.delay(options.delayMs || 500);
     }
 
     // 3) 导出

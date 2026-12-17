@@ -109,7 +109,6 @@ dark:{"--bg":"#281A12","--bg-card":"#3C2A1C","--bg-card-raised":"#442F20","--bg-
 "--input-focus-glow":"0 0 0 3px rgba(204,136,80,0.32)","--fab-hover-shadow":"0 6px 28px rgba(204,136,80,0.6)"}},
 ];
 
-export const ALL_THEMES:ThemePreset[]=T;
 export function getTheme(n:string):ThemePreset|undefined{return T.find(t=>t.name===n)}
 export function applyColorTheme(n:string):ThemePreset|undefined{
  const p=getTheme(n);if(!p)return;

@@ -78,18 +78,6 @@ export async function fetchLatestVersion(currentVersion?: string): Promise<Lates
 }
 
 /**
- * 通道 A：Tauri updater 检查更新（仅桌面端，主通道）
- * 有更新返回 Update 对象，无更新返回 null，网络/插件错误直接抛出。
- */
-export async function checkForUpdate(): Promise<UpdaterInfo | null> {
-  if (!isTauri()) return null;
-  const { invoke } = await import("@tauri-apps/api/core");
-  if (!await invoke<boolean>("updater_is_supported")) return null;
-  const { check } = await import("@tauri-apps/plugin-updater");
-  return await check({ timeout: UPDATER_CHECK_TIMEOUT_MS }) ?? null;
-}
-
-/**
  * 双通道检查编排（main.ts 后台检查与 ui-settings.ts 手动检查共用）：
  * 桌面端通道 A（updater，读 update.json 不走 GitHub API）权威；
  * 仅当通道 A 不可用/不支持时才回退通道 B（GitHub API）。

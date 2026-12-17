@@ -1693,16 +1693,6 @@ fn calc_daily_avg(price: f64, order_time: &str, end_date: &str, sell_price: f64)
 // ── Tauri Commands ────────────────────────────────────────
 
 #[tauri::command]
-fn import_csv(path: String, state: State<DbState>) -> Result<ImportResult, String> {
-    let file_path = PathBuf::from(&path);
-    if !file_path.exists() {
-        return Err(format!("文件不存在: {}", path));
-    }
-    let conn = state.db.lock().map_err(|e| e.to_string())?;
-    parse_csv_file(&file_path, &conn)
-}
-
-#[tauri::command]
 fn import_multiple_csv(paths: Vec<String>, state: State<DbState>) -> Result<ImportResult, String> {
     let conn = state.db.lock().map_err(|e| e.to_string())?;
     batch_import_csv(&paths, &conn)
@@ -2901,7 +2891,6 @@ pub fn run() {
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![
-            import_csv,
             import_multiple_csv,
             import_csv_content,
             import_xlsx_content,

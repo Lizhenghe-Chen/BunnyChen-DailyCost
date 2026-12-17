@@ -7,7 +7,28 @@ on:
 permissions:
   contents: write
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Test documentation scripts
+        run: node --test tests/page-counter.test.cjs
+      - name: Install pnpm
+        run: npm install -g pnpm@11.17.0
+      - name: Install frontend dependencies
+        working-directory: BunnyChen-Item-Bookkeeping
+        run: pnpm install --frozen-lockfile
+      - name: Type-check
+        working-directory: BunnyChen-Item-Bookkeeping
+        run: pnpm exec tsc --noEmit
+      - name: Build frontend
+        working-directory: BunnyChen-Item-Bookkeeping
+        run: pnpm exec vite build
   deploy:
+    needs: check
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

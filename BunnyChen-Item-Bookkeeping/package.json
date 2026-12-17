@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
+    "test": "node --test ../tests/page-counter.test.cjs",
     "preview": "vite preview",
     "tauri": "tauri",
     "tauri:updater-test": "tauri dev --config src-tauri/tauri.local-updater.conf.json"

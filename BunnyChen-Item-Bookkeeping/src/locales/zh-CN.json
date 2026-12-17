@@ -1,9 +1,7 @@
 {
   "app": {
     "title": "日耗仓 · DailyCost Vault — 你的资产账本，算清每一件物品的日均成本",
-    "description": "日耗仓，你的资产账本，算清每一件物品的日均成本。批量入仓，由你掌控。",
-    "og_title": "日耗仓 · DailyCost Vault",
-    "og_description": "你的资产账本，支持京东、淘宝、Steam、微信、支付宝订单导入与日均成本追踪。"
+    "description": "日耗仓，你的资产账本，算清每一件物品的日均成本。批量入仓，由你掌控。"
   },
   "nav": {
     "skip_to_main": "跳到主要内容",
@@ -11,10 +9,7 @@
     "home": "主页",
     "analytics": "分析",
     "settings": "设置",
-    "theme": "切换主题",
-    "theme_light": "☀️",
-    "theme_dark": "🌙",
-    "theme_system": "🌓"
+    "theme": "切换主题"
   },
   "stats": {
     "total_items": "物品总数",
@@ -102,7 +97,6 @@
     "sell_price": "售出价格",
     "net_cost": "净成本",
     "net_profit": "净收益",
-    "usage_days": "使用天数",
     "required": "必填",
     "optional_info": "可选信息"
   },
@@ -117,7 +111,6 @@
     "manual": "自定义"
   },
   "toast": {
-    "deleted": "已删除",
     "delete_failed": "删除失败",
     "saved": "已保存",
     "save_failed": "保存失败",
@@ -145,12 +138,12 @@
     "permanent_deleted": "已永久删除",
     "batch_restored": "已取消归档 {{count}} 个物品",
     "batch_deleted": "已永久删除 {{count}} 个物品",
-    "batch_archived": "已归档 {{count}} 个物品"
+    "batch_archived": "已归档 {{count}} 个物品",
+    "open_folder_failed": "???????"
   },
   "confirm": {
     "cancel": "取消",
     "ok": "确认",
-    "delete_item": "确定删除「{{name}}」吗？此操作不可撤销。",
     "archive_item": "确定归档「{{name}}」吗？归档后可在设置页的「归档管理」中恢复或永久删除。",
     "permanent_delete_item": "确定永久删除「{{name}}」吗？此操作不可撤销！",
     "batch_restore": "确定取消归档 {{count}} 个物品吗？",
@@ -190,7 +183,6 @@
     "import_desc": "导入浏览器扩展导出或微信/支付宝账单的 CSV / Excel 文件",
     "cross_platform_hint": "💡 推荐先导入京东/淘宝订单 CSV、再导入微信/支付宝账单：网购记录信息更全（含商品链接），账单重复会自动跨平台去重",
     "view_tutorial": "📖 查看教程 →",
-    "import_guide": "📖 查看使用说明 →",
     "drag_title": "拖拽 CSV / Excel 文件到此处",
     "drag_hint": "或将文件拖入应用窗口任意位置",
     "or_divider": "或",
@@ -211,8 +203,6 @@
     "precision_3": "3 位",
     "precision_4": "4 位",
     "precision_5": "5 位",
-    "db_management": "数据库管理",
-    "db_desc": "导出或导入完整的 SQLite 存档文件，用于备份和恢复所有数据",
     "backup_restore": "备份与恢复",
     "backup_restore_desc": "导出或导入完整的 SQLite 存档文件，用于备份和恢复所有数据",
     "asset_maintenance": "资产维护",
@@ -291,7 +281,6 @@
     "downloading": "⏳ 正在下载更新…",
     "update_failed": "❌ 更新失败",
     "network_error": "❌ 网络连接失败，请检查网络后重试",
-    "no_update_support": "当前环境不支持自动更新",
     "privacy": "🔒 隐私说明"
   },
   "share": {
@@ -336,7 +325,6 @@
     "stat_items": "物品数",
     "stat_total": "总价值",
     "stat_daily": "日均成本",
-    "fav_category": "最爱品类",
     "items_unit": "件",
     "per_day": "/天",
     "year_expense": "年度总支出",
@@ -348,7 +336,6 @@
   },
   "analytics": {
     "monthly_title": "月度消费趋势",
-    "monthly_filter_platform": "平台",
     "monthly_filter_time": "时间范围",
     "monthly_filter_all": "全部",
     "range_reset": "重置",
@@ -391,33 +378,6 @@
     "compare_total": "总额",
     "compare_avg_price": "均价",
     "compare_daily_per": "日均/件"
-  },
-  "profile": {
-    "type_digital": "数码先锋",
-    "type_gamer": "游戏玩家",
-    "type_fashion": "潮流猎手",
-    "type_homelife": "生活家",
-    "type_minimalist": "极简主义者",
-    "type_quality": "品质追求者",
-    "type_balanced": "全能型消费者",
-    "desc_digital": "消费以科技产品为主导，追求前沿设备与极致性能",
-    "desc_gamer": "虚拟世界的探索者，为热爱和体验付费",
-    "desc_fashion": "用穿搭表达自我，时尚是生活的重要部分",
-    "desc_homelife": "注重居家品质与味蕾享受，把日子过成诗",
-    "desc_minimalist": "少即是多，每件物品都经过深思熟虑",
-    "desc_quality": "宁缺毋滥，愿意为更好的品质支付溢价",
-    "desc_balanced": "消费结构均衡多元，生活丰富多彩",
-    "tag_loyal": "{{platform}}忠粉",
-    "tag_high_price": "高客单",
-    "tag_veteran": "资深买家",
-    "tag_active": "活跃买家",
-    "tag_years_user": "{{years}}年老用户",
-    "tag_category_fan": "{{category}}控",
-    "insight_daily_drain": "\"{{name}}\" 日均 {{daily}}，是你最\"贵\"的日常——每月吃掉 {{monthly}}",
-    "insight_digital": "数码类消费 {{pct}}%，建议关注设备使用率——买了不用才是真的贵",
-    "insight_game": "游戏消费 {{pct}}%，{{count}} 款游戏还在库里，玩回本了没？",
-    "insight_pareto": "前 20% 的物品贡献了 {{pct}}% 消费额，把钱花在刀刃上",
-    "insight_default": "看看月度趋势和分布，发现更多属于你的消费洞察"
   },
   "archive": {
     "title": "归档管理",

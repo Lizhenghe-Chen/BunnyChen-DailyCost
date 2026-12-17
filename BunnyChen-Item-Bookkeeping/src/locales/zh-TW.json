@@ -1,9 +1,7 @@
 {
   "app": {
     "title": "日耗倉 · DailyCost Vault — 你的資產帳本，算清每一件物品的日均成本",
-    "description": "日耗倉，你的資產帳本，算清每一件物品的日均成本。批量入倉，由你掌控。",
-    "og_title": "日耗倉 · DailyCost Vault",
-    "og_description": "你的資產帳本，支援京東、淘寶、Steam、微信、支付寶訂單匯入與日均成本追蹤。"
+    "description": "日耗倉，你的資產帳本，算清每一件物品的日均成本。批量入倉，由你掌控。"
   },
   "nav": {
     "skip_to_main": "跳到主要內容",
@@ -11,10 +9,7 @@
     "home": "主頁",
     "analytics": "分析",
     "settings": "設定",
-    "theme": "切換主題",
-    "theme_light": "☀️",
-    "theme_dark": "🌙",
-    "theme_system": "🌓"
+    "theme": "切換主題"
   },
   "stats": {
     "total_items": "物品總數",
@@ -102,7 +97,6 @@
     "sell_price": "售出價格",
     "net_cost": "淨成本",
     "net_profit": "淨收益",
-    "usage_days": "使用天數",
     "required": "必填",
     "optional_info": "可選資訊"
   },
@@ -117,7 +111,6 @@
     "manual": "自訂"
   },
   "toast": {
-    "deleted": "已刪除",
     "delete_failed": "刪除失敗",
     "saved": "已儲存",
     "save_failed": "儲存失敗",
@@ -151,7 +144,6 @@
   "confirm": {
     "cancel": "取消",
     "ok": "確認",
-    "delete_item": "確定刪除「{{name}}」嗎？此操作不可復原。",
     "archive_item": "確定歸檔「{{name}}」嗎？歸檔後可在設定頁的「歸檔管理」中恢復或永久刪除。",
     "permanent_delete_item": "確定永久刪除「{{name}}」嗎？此操作不可復原！",
     "batch_restore": "確定取消歸檔 {{count}} 個物品嗎？",
@@ -191,7 +183,6 @@
     "import_desc": "匯入瀏覽器擴充功能匯出或微信/支付寶帳單的 CSV / Excel 檔案",
     "cross_platform_hint": "💡 建議先匯入京東/淘寶訂單 CSV、再匯入微信/支付寶帳單：網購記錄資訊更全（含商品連結），帳單重複會自動跨平台去重",
     "view_tutorial": "📖 檢視教學 →",
-    "import_guide": "📖 檢視使用說明 →",
     "drag_title": "拖曳 CSV / Excel 檔案到此處",
     "drag_hint": "或將檔案拖入應用視窗任意位置",
     "or_divider": "或",
@@ -212,8 +203,6 @@
     "precision_3": "3 位",
     "precision_4": "4 位",
     "precision_5": "5 位",
-    "db_management": "資料庫管理",
-    "db_desc": "匯出或匯入完整的 SQLite 存檔檔案，用於備份和恢復所有資料",
     "backup_restore": "備份與恢復",
     "backup_restore_desc": "匯出或匯入完整的 SQLite 存檔檔案，用於備份和恢復所有資料",
     "asset_maintenance": "資產維護",
@@ -292,7 +281,6 @@
     "downloading": "⏳ 正在下載更新…",
     "update_failed": "❌ 更新失敗",
     "network_error": "❌ 網路連線失敗，請檢查網路後重試",
-    "no_update_support": "目前環境不支援自動更新",
     "privacy": "🔒 隱私說明"
   },
   "share": {
@@ -337,7 +325,6 @@
     "stat_items": "物品數",
     "stat_total": "總價值",
     "stat_daily": "日均成本",
-    "fav_category": "最愛品類",
     "items_unit": "件",
     "per_day": "/天",
     "year_expense": "年度總支出",
@@ -349,7 +336,6 @@
   },
   "analytics": {
     "monthly_title": "月度消費趨勢",
-    "monthly_filter_platform": "平台",
     "monthly_filter_time": "時間範圍",
     "monthly_filter_all": "全部",
     "range_reset": "重設",
@@ -392,33 +378,6 @@
     "compare_total": "總額",
     "compare_avg_price": "均價",
     "compare_daily_per": "日均/件"
-  },
-  "profile": {
-    "type_digital": "數碼先鋒",
-    "type_gamer": "遊戲玩家",
-    "type_fashion": "潮流獵手",
-    "type_homelife": "生活家",
-    "type_minimalist": "極簡主義者",
-    "type_quality": "品質追求者",
-    "type_balanced": "全能型消費者",
-    "desc_digital": "消費以科技產品為主導，追求前沿設備與極致效能",
-    "desc_gamer": "虛擬世界的探索者，為熱愛和體驗付費",
-    "desc_fashion": "用穿搭表達自我，時尚是生活的重要部分",
-    "desc_homelife": "注重居家品質與味蕾享受，把日子過成詩",
-    "desc_minimalist": "少即是多，每件物品都經過深思熟慮",
-    "desc_quality": "寧缺毋濫，願意為更好的品質支付溢價",
-    "desc_balanced": "消費結構均衡多元，生活豐富多彩",
-    "tag_loyal": "{{platform}}忠粉",
-    "tag_high_price": "高客單",
-    "tag_veteran": "資深買家",
-    "tag_active": "活躍買家",
-    "tag_years_user": "{{years}}年老用戶",
-    "tag_category_fan": "{{category}}控",
-    "insight_daily_drain": "\"{{name}}\" 日均 {{daily}}，是你最\"貴\"的日常——每月吃掉 {{monthly}}",
-    "insight_digital": "數碼類消費 {{pct}}%，建議關注裝置使用率——買了不用才是真的貴",
-    "insight_game": "遊戲消費 {{pct}}%，{{count}} 款遊戲還在庫裡，玩回本了沒？",
-    "insight_pareto": "前 20% 的物品貢獻了 {{pct}}% 消費額，把錢花在刀刃上",
-    "insight_default": "看看月度趨勢和分佈，發現更多屬於你的消費洞察"
   },
   "archive": {
     "title": "歸檔管理",

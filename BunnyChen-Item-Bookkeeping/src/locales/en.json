@@ -1,9 +1,7 @@
 {
   "app": {
     "title": "DailyCost Vault — Your asset ledger, know the real daily cost of every item",
-    "description": "DailyCost Vault, your asset ledger that shows the real daily cost of every item. Bulk import, yours to control.",
-    "og_title": "DailyCost Vault",
-    "og_description": "Your asset ledger supporting JD.com, Taobao, Steam, WeChat, and Alipay order imports with daily cost tracking."
+    "description": "DailyCost Vault, your asset ledger that shows the real daily cost of every item. Bulk import, yours to control."
   },
   "nav": {
     "skip_to_main": "Skip to main content",
@@ -11,10 +9,7 @@
     "home": "Home",
     "analytics": "Analytics",
     "settings": "Settings",
-    "theme": "Toggle theme",
-    "theme_light": "☀️",
-    "theme_dark": "🌙",
-    "theme_system": "🌓"
+    "theme": "Toggle theme"
   },
   "stats": {
     "total_items": "Total Items",
@@ -102,7 +97,6 @@
     "sell_price": "Sell Price",
     "net_cost": "Net Cost",
     "net_profit": "Net Profit",
-    "usage_days": "Usage Days",
     "required": "Required",
     "optional_info": "Optional Info"
   },
@@ -117,7 +111,6 @@
     "manual": "Custom"
   },
   "toast": {
-    "deleted": "Deleted",
     "delete_failed": "Delete failed",
     "saved": "Saved",
     "save_failed": "Save failed",
@@ -151,7 +144,6 @@
   "confirm": {
     "cancel": "Cancel",
     "ok": "Confirm",
-    "delete_item": "Delete \u201C{{name}}\u201D? This cannot be undone.",
     "archive_item": "Archive \u201C{{name}}\u201D? You can restore or permanently delete it in Settings > Archive.",
     "permanent_delete_item": "Permanently delete \u201C{{name}}\u201D? This cannot be undone!",
     "batch_restore": "Unarchive {{count}} items?",
@@ -191,7 +183,6 @@
     "import_desc": "Import CSV / Excel files from browser extensions or WeChat/Alipay bills",
     "cross_platform_hint": "💡 Recommended: import JD/Taobao order CSVs first, then WeChat/Alipay bills — online-shopping records carry richer info (product links), and bill duplicates are auto-deduped across platforms",
     "view_tutorial": "📖 View Tutorial →",
-    "import_guide": "📖 View Usage Guide →",
     "drag_title": "Drag & drop CSV / Excel files here",
     "drag_hint": "Or drop files anywhere in the app window",
     "or_divider": "or",
@@ -212,8 +203,6 @@
     "precision_3": "3 places",
     "precision_4": "4 places",
     "precision_5": "5 places",
-    "db_management": "Database Management",
-    "db_desc": "Export or import complete SQLite archive for backup and restore",
     "backup_restore": "Backup & Restore",
     "backup_restore_desc": "Export or import a complete SQLite archive to back up or restore all data",
     "asset_maintenance": "Asset Maintenance",
@@ -292,7 +281,6 @@
     "downloading": "⏳ Downloading update…",
     "update_failed": "❌ Update failed",
     "network_error": "❌ Network error, please check your connection and retry",
-    "no_update_support": "Auto-update not supported in this environment",
     "privacy": "🔒 Privacy Policy"
   },
   "share": {
@@ -337,7 +325,6 @@
     "stat_items": "Items",
     "stat_total": "Total Value",
     "stat_daily": "Daily Cost",
-    "fav_category": "Top Category",
     "items_unit": "items",
     "per_day": "/day",
     "year_expense": "Year Spending",
@@ -349,7 +336,6 @@
   },
   "analytics": {
     "monthly_title": "Monthly Spending Trend",
-    "monthly_filter_platform": "Platform",
     "monthly_filter_time": "Time Range",
     "monthly_filter_all": "All",
     "range_reset": "Reset",
@@ -392,33 +378,6 @@
     "compare_total": "Total",
     "compare_avg_price": "Avg Price",
     "compare_daily_per": "Daily/Item"
-  },
-  "profile": {
-    "type_digital": "Tech Pioneer",
-    "type_gamer": "Gamer",
-    "type_fashion": "Fashion Hunter",
-    "type_homelife": "Homelife Lover",
-    "type_minimalist": "Minimalist",
-    "type_quality": "Quality Seeker",
-    "type_balanced": "All-Rounder",
-    "desc_digital": "Your spending is driven by technology — chasing cutting-edge gadgets and peak performance",
-    "desc_gamer": "An explorer of virtual worlds, paying for passion and experiences",
-    "desc_fashion": "Expressing yourself through style — fashion is a key part of your life",
-    "desc_homelife": "You value home quality and culinary delights — turning everyday life into art",
-    "desc_minimalist": "Less is more — every possession is carefully considered",
-    "desc_quality": "Quality over quantity — willing to pay a premium for the best",
-    "desc_balanced": "Well-rounded spending across categories — a rich and varied lifestyle",
-    "tag_loyal": "{{platform}} Loyalist",
-    "tag_high_price": "High Spender",
-    "tag_veteran": "Veteran Buyer",
-    "tag_active": "Active Buyer",
-    "tag_years_user": "{{years}}-Year User",
-    "tag_category_fan": "{{category}} Fan",
-    "insight_daily_drain": "\"{{name}}\" costs {{daily}}/day — that's {{monthly}}/month draining from your wallet",
-    "insight_digital": "Tech takes {{pct}}% of your spending — focus on device utilization to get real value",
-    "insight_game": "Gaming at {{pct}}% — {{count}} games still in your library. Played them all?",
-    "insight_pareto": "Top 20% of items account for {{pct}}% of spending — make every purchase count",
-    "insight_default": "Explore your monthly trends and distribution for more personal insights"
   },
   "archive": {
     "title": "Archived Items",

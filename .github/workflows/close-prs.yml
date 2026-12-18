@@ -1,0 +1,37 @@
+name: Close Pull Requests
+
+on:
+  pull_request_target:
+    types: [opened, reopened]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+
+jobs:
+  close-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Close PR and direct to Issues
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const pr = context.payload.pull_request;
+            const issuesUrl = `https://github.com/${owner}/${repo}/issues`;
+            const body = [
+              '感谢你的关注与贡献！',
+              '',
+              '本仓库为**单向发布 / 知识副本仓库**，项目的实际开发与发布在私有仓库进行，**暂不支持 Pull Request**，此 PR 已自动关闭。',
+              '',
+              `如有问题、反馈或建议，请直接在 [Issues](${issuesUrl}) 中提出，谢谢理解与支持！`,
+              '',
+              '---',
+              '',
+              'Thanks for your interest! This repository is a **one-way publication / knowledge mirror**. Development happens in a private repository and **pull requests are not accepted**. This PR has been closed automatically.',
+              '',
+              `For questions, feedback, or suggestions, please open an [Issue](${issuesUrl}) instead.`,
+            ].join('\n');
+            await github.rest.issues.createComment({ owner, repo, issue_number: pr.number, body });
+            await github.rest.pulls.update({ owner, repo, pull_number: pr.number, state: 'closed' });

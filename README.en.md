@@ -36,6 +36,8 @@
   <a href="https://bunnychen.top/BunnyChen-DailyCost/PRIVACY/"><b>🔒 Privacy</b></a>
 </p>
 
+> ⚠️ **Pull Requests**: this repository is a one-way publication / knowledge mirror — **pull requests are not accepted** (new PRs are closed automatically). For questions or suggestions, please open an [Issue](https://github.com/Lizhenghe-Chen/BunnyChen-DailyCost/issues).
+
 ---
 
 ## ⭐ Star History
@@ -256,3 +258,5 @@ DailyCost Vault is currently developed and maintained independently. If you appr
 ---
 
 > 💬 Questions or suggestions? Feel free to open an [Issue](https://github.com/Lizhenghe-Chen/BunnyChen-DailyCost/issues).
+>
+> ⚠️ **Pull requests are not supported** in this repository; any PR will be closed automatically. Please use Issues instead.

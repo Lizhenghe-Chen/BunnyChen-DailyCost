@@ -36,6 +36,8 @@
   <a href="https://bunnychen.top/BunnyChen-DailyCost/PRIVACY/">🔒 隐私说明</a>
 </p>
 
+> ⚠️ **PR 说明**：本仓库为单向发布 / 知识副本仓库，**暂不支持 Pull Request**（新 PR 会被自动关闭）。有问题或建议请直接提交 [Issue](https://github.com/Lizhenghe-Chen/BunnyChen-DailyCost/issues)。
+
 ---
 
 ## ⭐ Star History
@@ -247,3 +249,5 @@ cd src-tauri && cargo check
 ---
 
 > 💬 有问题或建议？欢迎提交 [Issue](https://github.com/Lizhenghe-Chen/BunnyChen-DailyCost/issues)。
+>
+> ⚠️ 本仓库**暂不支持 Pull Request**，任何 PR 都会被自动关闭，请通过 Issues 反馈。
